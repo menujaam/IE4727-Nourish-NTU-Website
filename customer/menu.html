@@ -1,0 +1,226 @@
+<! doctype html>
+<html lang = "en">
+<head>
+	<title>Menu</title>
+	<meta charset = "utf-8">
+
+    <link rel = "stylesheet" href = "../style.css">
+
+    <script>
+
+        function showMenu(menuId) {
+          document.getElementById(menuId).style.display = 'flex';
+       }
+
+         function closeMenu(menuId) {
+            document.getElementById(menuId).style.display = 'none';
+        }
+
+    </script>
+
+</head>
+
+<body>
+
+<div id = "wrapper">
+
+<header></header>
+
+<nav>
+        <b>
+            <a href="index.html"><span class = "notcurrentpage">Home</span></a> &nbsp; 
+            <a href="menu.html"><span class = "currentpage">Menu</span></a> &nbsp; 
+            <a href="order.html"><span class = "notcurrentpage">Order</span></a> &nbsp; 
+            <a href="feedback.html"><span class = "notcurrentpage">Your Feedback</span></a>
+       </b>
+</nav>
+
+<div id="box">
+   <div class="stores">
+    
+        <h2>🍴 Select a Store to View Its Menu</h2>
+        
+        <!--Store 1: Crowded Bowl -->
+        <div class="store" onclick="showMenu('crowdedBowlMenu')">
+        <img src="../images/crowedbowl.jpg" alt="Crowded Bowl"; width = 100%; height = auto; >
+        <h2>Crowded Bowl</h2>
+        </div>
+       
+         <!--Store 2: KouFu -->
+          <div class="store" onclick="showMenu('koufuMenu')">
+          <img src="../images/koufu.webp" alt="KouFu";  width = 100%; height = auto;>
+          <h2>Koufu</h2>
+          </div>
+      
+         <!--Store 3: NTU Smootie Bar -->
+          <div class="store" onclick="showMenu('smoothieMenu')">
+          <img src="../images/smoothiebar.webp" alt="NTU Smoothie Bar";  width = 100%; height = auto;>
+           <h2>NTU Smoothie Bar</h2>
+          </div>
+   </div>
+</div>
+
+<!-- Popups for each store -->
+<div>
+<div id="crowdedBowlMenu" class="menu-popup">
+<div class="menu-content">
+    
+    <span class="close-btn" onclick="closeMenu('crowdedBowlMenu')">&times;</span>
+    <h3>Crowded Bowl Menu</h3>
+    <table>
+         <tr>
+            <th>Item</th>
+            <th>Description</th>
+            <th>Cost</th>
+         </tr>
+         
+         <!--Grilled Chicken Salad-->
+          <tr>
+            <td>
+                <p><strong>Grilled Chicken Salad</strong></p><br>
+            </td>
+          
+            <td>
+                Tender grilled chicken served with rice, sautéed greens, and a choice of house-made sauces. Perfect for a balanced, protein-packed meal.
+            </td>
+
+            <td> $5.00</td>
+
+         <!--Vegetarian Salad-->
+          <tr>
+            <td>
+                <p><strong>Vegetarian Salad</strong></p><br>
+            </td>
+          
+            <td>
+                A wholesome mix of tofu, fresh vegetables, and brown rice, drizzled with sesame dressing for a light yet filling option.
+            </td>
+
+            <td> $4.50</td>
+          
+            <!--Salmon Salad-->
+          <tr>
+            <td>
+                <p><strong>Salmon Salad</strong></p><br>
+            </td>
+          
+            <td>
+                A wholesome mix of tofu, fresh vegetables, and brown rice, drizzled with sesame dressing for a light yet filling option.
+            </td>
+
+            <td> $6.00</td>
+        
+         </tr>
+   </table>
+   <br>
+   <a href="order.html"><span class="ordernow">Order Now</span></a>
+</div>
+</div>
+
+<div id="koufuMenu" class="menu-popup">
+  <div class="menu-content">
+    <span class="close-btn" onclick="closeMenu('koufuMenu')">&times;</span>
+    <h3>Koufu Menu</h3>
+    <table>
+      <!-- Chicken Rice -->
+      <tr>
+        <td>
+          <p><strong>Chicken Rice</strong></p><br>
+        </td>
+
+        <td>
+          Classic Hainanese-style chicken served with fragrant rice, cucumber slices, and chili garlic sauce.
+        </td>
+
+        <td>$4.00</td>
+      </tr>
+
+      <!-- Laksa -->
+      <tr>
+        <td>
+          <p><strong>Laksa</strong></p><br>
+        </td>
+
+        <td>
+          Rich and spicy coconut-based noodle soup with prawns, fishcake, and bean sprouts, topped with sambal.
+        </td>
+
+        <td>$4.50</td>
+      </tr>
+
+      <!-- Fish Soup -->
+      <tr>
+        <td>
+          <p><strong>Fish Soup</strong></p><br>
+        </td>
+
+        <td>
+          Clear, comforting broth with fresh fish slices, tofu, and vegetables — a light and nourishing choice.
+        </td>
+
+        <td>$5.00</td>
+      </tr>
+    </table>
+    <br>
+    <a href="order.html"><span class="ordernow">Order Now</span></a>
+  </div>
+</div>
+
+<div id="smoothieMenu" class="menu-popup">
+  <div class="menu-content">
+    <span class="close-btn" onclick="closeMenu('smoothieMenu')">&times;</span>
+    <h3>NTU Smoothie Bar Menu</h3>
+    <table>
+    <!-- Blueberry Smoothie -->
+      <tr>
+        <td>
+          <p><strong>Blueberry Smoothie</strong></p><br>
+        </td>
+
+        <td >
+          Fresh blueberries blended with yogurt and honey, creating a creamy, fruity smoothie rich in vitamin C.
+        </td>
+
+        <td>$3.50</td>
+      </tr>
+
+      <!-- Banana Boost -->
+      <tr>
+        <td >
+          <p><strong>Banana Boost</strong></p><br>
+        </td>
+
+        <td>
+          A thick and energizing blend of bananas, milk, and oats — perfect for a quick post-class refreshment.
+        </td>
+
+        <td>$3.00</td>
+      </tr>
+
+      <!-- Mango Magic -->
+      <tr>
+        <td>
+          <p><strong>Mango Magic</strong></p><br>
+        </td>
+
+        <td>
+          Tropical mango purée mixed with yogurt and ice for a smooth, naturally sweet tropical delight.
+        </td>
+
+        <td>$4.00</td>
+      </tr>
+      </table>
+   <br>
+   <a href="order.html"><span class="ordernow">Order Now</span></a>
+  </div>
+ </div>
+
+ <footer>
+       Copyright &copy; 2025 Nourish@NTU 
+       <br>
+       <a href="index.html">nourish@NTU.com</a>
+ </footer>
+</div>
+
+</body>
+</html>

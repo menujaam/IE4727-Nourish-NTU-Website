@@ -1,0 +1,628 @@
+
+body{
+     background: #fff7c4
+}
+
+header{
+    height: 80px;
+    border-radius: 20px;
+    background: #17542A;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    background-image: url(images/logo.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;  
+    margin-bottom: 20px;
+}
+
+footer{
+    background: #689075;
+    border-radius: 20px;
+    text-align: center;
+    font-style: italic;
+    align-content: center;
+    margin: 0px;
+    height: 5%;
+    padding: 1% 0%;
+    text-decoration: none;
+}
+
+h1{
+  font-family: 'Montserrat', sans-serif;
+  color: #17542A;
+  text-align: center;
+}
+
+h2{
+  font-family: 'Montserrat', sans-serif;
+  color: #17542A;
+}
+
+h3{
+    font-family: 'Montserrat', sans-serif;
+    color: #17542A;
+}
+
+p, body {
+     font-family: 'Open Sans', sans-serif;
+}
+
+#wrapper{
+   width: 80%;
+   margin: auto;
+   min-width: 800px;
+   border-radius: 20px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+   background: #ffff
+
+}
+
+#box{display: flex;
+  height: auto;
+}
+
+.centrealign { /* added for centre align */
+    display: flex;
+    /*background-color: #4d5020;*/
+    width: 100%;
+    min-width: 800px;
+    height: auto;
+    align-content: center;
+}
+
+.aboutcontent{
+    margin-right: 50px;
+}
+
+
+/* styling for navigation */
+/* no underline + different link colours and effects for visited and unvisited */
+
+nav {
+  text-align: center;          /* center all links horizontally */
+  padding: 15px 0;             /* add some space top & bottom */
+}
+
+nav a {
+  text-decoration: none;
+  color: #A29C9C;              /* dark grey text */
+  font-size: 18px;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: bold;
+  margin: 0 20px;
+}
+
+.notcurrentpage:hover {
+  color: #FFF8E7;               /* cream text */
+  background: #59AC77;          /* lighter green background */
+  border-radius: 90px;
+  padding: 10px 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.currentpage {
+  padding: 10px 20px;             /* space inside the button */
+  border-radius: 90px;
+  color: #FFF8E7;
+  background: #17542A;         /* dark green button color */
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25) 
+}
+
+/*HOME DESIGN*/
+/* aligning the image to the left */
+.imgfloatleft{
+    margin-left: 30px; 
+    margin-right: 30px;
+    margin-top: 10px;
+    margin-top: 15px;
+    
+}
+
+/*aligning text besign image */
+.textonright{
+     padding: 0% 5%;
+     align-content: top;
+}
+
+/*styling of the reviews */
+
+.reviews{
+    border: 3px solid #fff;
+    padding: 5px;
+}
+.review {
+    width: 50%;
+    float: left;
+    padding: 15px;
+    margin-top: 5px;
+    background-color: #FFF8E7;
+    border: 2px solid #17542A;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+} 
+
+.review:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* styling of enquiry */
+.contact-options a {
+  color: #17542A;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-options a:hover {
+  text-decoration: underline;
+  color: #59AC77;
+}
+
+
+/* ACCOUNT DESIGN */
+
+/*Login Page*/
+.login-container {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    margin-left:250px;
+}
+
+/* Input fields styling */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+}
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+.input-group input:focus {
+    border-color: #59AC77;
+    outline: none;
+}
+
+/* MENU DESIGN */
+.stores{
+    border: 3px solid #fff;
+    padding: 5px;
+    margin-left: 280px;
+}
+.store {
+    width: 50%;
+    float: left;
+    padding: 15px;
+    margin-top: 5px;
+    background-color: #FFF8E7;
+    border: 2px solid #17542A;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+} 
+
+.store:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+/*When you click on the stall, the menu will pop up*/
+/* Popup styling */
+  /* Overlay (full screen, scrollable) */
+.menu-popup {
+  display: none;                /* show via .open class */
+  position: fixed;
+  inset: 0;                     /* top:0; right:0; bottom:0; left:0 */
+  background: rgba(0,0,0,0.6);
+  z-index: 1000;                /* ensure above page */
+  justify-content: center;
+  align-items: flex-start;      /* start at top */
+  overflow-y: auto;             /* allow scrolling if tall */
+  padding: 40px 16px;           /* breathing room */
+}
+
+/* Toggle this class in JS when opening */
+.menu-popup.open { display: flex; }
+
+/* Panel */
+.menu-content {
+  background: #fff;
+  width: min(800px, 100%);
+  border-radius: 15px;
+  text-align: left;
+  position: relative;
+  padding: 20px 20px 72px;      /* extra bottom space for actions */
+  max-height: 90vh;             /* constrain height */
+  overflow: auto;               /* scroll inside if needed */
+}
+
+/* Close X */
+.close-btn {
+  position: absolute;
+  top: 8px; right: 15px;
+  font-size: 22px;
+  cursor: pointer; color: #333;
+}
+
+/* Sticky actions bar so button never disappears */
+.popup-actions {
+  position: sticky;
+  bottom: -20px;                /* pulls into view as you scroll */
+  background: linear-gradient(to top, #fff 70%, rgba(255,255,255,0));
+  padding: 12px 0 4px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Button: center it, no hard margin-left */
+.ordernow {
+  padding: 10px 20px;
+  border-radius: 90px;
+  color: #FFF8E7;
+  background: #17542A;
+  box-shadow: 0 4px 4px rgba(0,0,0,0.25);
+  text-decoration: none;
+  text-align: center;
+  display: inline-block;
+  margin-left: 350px;                    /* remove 300px push */
+  font-weight: bold;
+  font-family: 'Montserrat', sans-serif;
+  transition: background 0.3s ease;
+}
+.ordernow:hover { background: #4A9165; cursor: pointer; }
+
+/* Table: keep it inside, avoid overflow */
+table {
+  width: 100%;
+  border: 1px solid;
+  border-collapse: collapse;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 100%;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+  margin: 10px 0px;
+}
+td:nth-of-type(odd), th:nth-of-type(odd) {
+  text-align: center;
+  padding: 20px;
+}
+table tr:nth-of-type(odd)  { background-color: #79ad89; }
+table tr:nth-of-type(even) { background-color: #FFF8E7; }
+
+/* Small screens: full width panel */
+@media (max-width: 600px) {
+  .menu-content { width: 100%; border-radius: 12px; }
+}
+
+/* Signup link styling */
+.signup-link {
+    margin-top: 20px;
+    font-size: 14px;
+}
+.signup-link a {
+    color: #007bff;
+    text-decoration: none;
+}
+.signup-link a:hover {
+    text-decoration: underline;
+}
+
+/* ORDER PAGE DESIGN */
+.checkout {
+  padding: 10px 20px;             /* space inside the button */
+  border-radius: 90px;            /* rounded edges */
+  color: #FFF8E7;                 /* cream text color */
+  background: #17542A;            /* dark green button color */
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);  /* subtle shadow */
+  text-decoration: none;          /* remove underline */
+  text-align: center;             /* center text */
+  display: inline-block;          /* make sure button aligns properly */
+  margin-left: 145px;
+  font-weight: bold;              /* optional: make text stand out */
+  font-family: 'Montserrat', sans-serif;
+  transition: background 0.3s ease;
+}
+
+/* Hover effect */
+.checkout:hover {
+  background: #4A9165;            /* lighter green when hovered */
+  cursor: pointer;
+}
+
+/* Button appears disabled when form incomplete */
+button[type="submit"].is-disabled,
+input[type="submit"].is-disabled {
+  opacity: 0.6;
+  pointer-events: none;   /* prevents accidental clicks via JS focus */
+}
+
+
+/*Customer Info Table*/
+.customer-info, .stall-info {
+  border: none;
+  border-radius: 18px;
+  background: #FFF8E7;
+  width: 65%;
+  margin: 30px auto;
+  padding: 25px 40px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.customer-info label, .stall-info label {
+  display: block;
+  font-weight: 600;
+  color: #17542A;
+  margin-bottom: 5px;
+}
+
+.customer-info input, .stall-info input, .stall-info textarea {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: #F5F1E3;
+  padding: 10px;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.customer-info input:focus, .stall-info input:focus {
+  outline: none;
+  box-shadow: 0 0 5px #59AC77;
+}
+/* to show error in input of form */
+.errors {
+  color: red;
+  font-size: 14px;
+  margin-top: 0px;
+  text-align: left;
+}
+
+#address:disabled { background: #f2f2f2; cursor: not-allowed; }
+
+legend {
+  font-weight: bold;
+  color: #17542A;
+  padding: 0 10px;
+}
+
+.previous-orders {
+  display: block;                        /* allows centering with margin auto */
+  margin: 20px auto;                     /* centers horizontally */
+  padding: 10px 20px;                    /* space inside the button */
+  border-radius: 90px;                   /* rounded edges */
+  color: #FFF8E7;                        /* cream text color */
+  background: #17542A;                   /* dark green button color */
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25); /* subtle shadow */
+  text-decoration: none;                 /* remove underline */
+  text-align: center;                    /* center text inside */
+  font-weight: bold;                     /* make text stand out */
+  font-family: 'Montserrat', sans-serif; /* clean modern font */
+  transition: background 0.3s ease;      /* smooth hover transition */
+}
+
+/* Hover effect */
+.previous-orders:hover {
+  background: #4A9165;                   /* lighter green on hover */
+  cursor: pointer;
+}
+
+
+
+/* FEEDBACK PAGE */
+#feedback_form h2,
+#feedback_form p {
+  text-align: center;
+}
+
+/*FEEDBACK FORM*/
+/* ---------- Fieldsets & Inputs ---------- */
+fieldset {
+  border: none;
+  margin-bottom: 25px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+  color: #333;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.input-field{
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #59AC77; /* mid green */
+  outline: none;
+}
+
+/* ---------- Rating Stars (numbers) ---------- */
+.stars label {
+  display: inline-block;
+  margin-right: 8px;
+  background: #E7F4EB;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.stars input[type="radio"] {
+  margin-right: 4px;
+}
+
+.stars label:hover {
+  background: #D8ECD8;
+}
+
+/* ---------- Submit Button ---------- */
+button.feedback {
+  display: block;
+  margin: 25px auto 10px auto;
+  background-color: #17542A; /* dark green */
+  color: #FFF8E7;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  transition: background 0.3s, transform 0.2s;
+}
+
+button.feedback:hover {
+  background-color: #4A9165; /* lighter green */
+  transform: scale(1.05);
+}
+
+button.feedback:active {
+  transform: scale(0.98);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  #feedback_form {
+    width: 90%;
+    padding: 25px;
+  }
+}
+
+/*Confirmation Page */
+
+.confirmation-box {
+ margin: 50px auto;
+ padding: 30px;
+}
+
+.order-summary {
+ margin: 50px 0;
+}
+                
+.btn-home {
+  padding: 10px 20px;             /* space inside the button */
+  border-radius: 90px;            /* rounded edges */
+  color: #FFF8E7;                 /* cream text color */
+  background: #17542A;            /* dark green button color */
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);  /* subtle shadow */
+  text-decoration: none;          /* remove underline */
+  text-align: center;             /* center text */
+  display: inline-block;          /* make sure button aligns properly */
+  margin-left: 350px;
+  font-weight: bold;              /* optional: make text stand out */
+  font-family: 'Montserrat', sans-serif;
+  transition: background 0.3s ease;
+}
+
+/* Feedback Confirmation*/
+.feedback-confirmation {
+max-width: 700px;
+margin: 50px auto;
+padding: 40px;
+border-radius: 15px;
+box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+text-align: center;
+background-color: #ffff ;
+}
+
+.success-title {
+font-size: 32px;
+margin: 20px 0;
+font-weight: bold;
+}
+
+.success-message {
+font-size: 18px;
+line-height: 1.6;
+margin: 20px 0;
+opacity: 0.95;
+}
+                    
+.feedback-details {
+background: rgba(255, 255, 255, 0.1);
+border-radius: 10px;
+padding: 20px;
+margin: 25px 0;
+text-align: left;
+}
+                    
+.feedback-details p {
+margin: 10px 0;
+font-size: 16px;
+}
+                    
+.rating-stars {
+color: #ffd700;
+font-size: 24px;
+margin: 10px 0;
+}
+
+.feedback-button {
+  padding: 10px 20px;             /* space inside the button */
+  border-radius: 90px;            /* rounded edges */
+  color: #FFF8E7;                 /* cream text color */
+  background: #17542A;            /* dark green button color */
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);  /* subtle shadow */
+  text-decoration: none;          /* remove underline */
+  text-align: center;             /* center text */
+  display: inline-block;          /* make sure button aligns properly */
+  font-weight: bold;              /* optional: make text stand out */
+  font-family: 'Montserrat', sans-serif;
+  transition: background 0.3s ease;
+}
+
+.feedback-button:hover {
+  background-color: #4A9165; /* lighter green */
+  transform: scale(1.05);
+}
+
+/* The alert message box */
+.alert {
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #17542A;
+  color: white;
+  /*margin-bottom: 15px;*/
+}
+
+/* The close button */
+.closebtn {
+  margin-left: 15px;
+  color: white;
+  font-weight: bold;
+  float: right;
+  font-size: 22px;
+  line-height: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* When moving the mouse over the close button */
+.closebtn:hover {
+  color: black;
+}

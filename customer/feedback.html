@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Your Feedback</title>
+
+  <link rel="stylesheet" href="../style.css">
+
+  <script type="text/javascript" src="feedbackvalidation.js"></script>
+
+  
+</head>
+
+<body>
+<div id="wrapper">
+
+  <header> </header>
+
+  <nav>
+    <b>
+      <a href="index.html"><span class="notcurrentpage">Home</span></a> &nbsp; 
+      <a href="update_menu.php"><span class="notcurrentpage">Menu</span></a> &nbsp; 
+      <a href="order.php"><span class="notcurrentpage">Order</span></a> &nbsp; 
+      <a href="feedback.html"><span class="currentpage">Your Feedback</span></a>
+    </b>
+  </nav>
+
+  <div>
+    
+    <form id="feedback_form" action="feedback.php" method="post" novalidate>
+      <h2>We value your feedback!</h2>
+      <p>Please tell us about your experience so we can improve!</p>
+
+      <fieldset>
+          <label for="fb_name">* Name</label>
+          <input type="text" class="input-field" id="fb_name" name="fb_name" maxlength="50" required placeholder="Enter your name">
+          <br><span id="fb_name_err" class="errors"></span><br>
+
+          <label for="fb_email">* Email</label>
+          <input type="email" class="input-field" id="fb_email" name="fb_email" maxlength="80" required placeholder="Enter your email address">
+          <br><span id="fb_email_err" class="errors"></span><br>
+
+          <label for="fb_stall">Stall (optional)</label>
+          <select id="fb_stall" name="fb_stall" class="input-field">
+            <option value="">-- Select --</option>
+            <option>Crowded Bowl</option>
+            <option>Koufu</option>
+            <option>NTU Smoothie Bar</option>
+          </select>
+      
+        <h3>Rate your experience :</h3>
+
+        <label>* Overall Rating</label>
+        <div class="stars">
+          <label><input type="radio" name="fb_rating" value="1" required> 1</label>
+          <label><input type="radio" name="fb_rating" value="2"> 2</label>
+          <label><input type="radio" name="fb_rating" value="3"> 3</label>
+          <label><input type="radio" name="fb_rating" value="4"> 4</label>
+          <label><input type="radio" name="fb_rating" value="5"> 5</label>
+        </div>
+        <span id="fb_rating_err" class="errors"></span><br>
+
+        <label for="fb_message">* Your Comments</label>
+        <textarea id="fb_message" name="fb_message" class="input-field" rows="6" maxlength="2000" required
+          placeholder="What did we do well? What can we improve?"></textarea>
+        <br><span id="fb_message_err" class="errors"></span><br>
+        <button type="submit" class="feedback">Submit Feedback</button>
+      </fieldset>
+    </form>
+  </div>
+
+  <footer>
+    Copyright &copy; 2025 Nourish@NTU 
+    <br>
+    <a href="index.html">nourish@NTU.com</a>
+  </footer>
+
+
+
+</div>
+</body>
+</html>
